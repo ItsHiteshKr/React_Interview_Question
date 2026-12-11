@@ -68,5 +68,11 @@ npm run lint
 - **Todo List** - Add, complete, edit, and delete todo items.
 - **Stopwatch** - Start, pause, and reset an elapsed-time display.
 - **Quiz App** - Answer questions, track correct-answer score, and view results.
+- **Infinite Scroll** - Load and display photo results from JSONPlaceholder.
+- **Chips Input** - Add chips by pressing Enter or clicking the button, and remove them individually.
+- **Chess Board** - Display an 8-by-8 chessboard layout (work in progress).
+- **Transfer List** - Move selected or all items between two lists.
 
+### Hard
 
+- **OTP Validation** - Enter email and phone details and validate OTPs (work in progress).
