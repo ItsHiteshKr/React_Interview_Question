@@ -21,8 +21,14 @@ import Column_Table from "../challanges/medium/Column_Table";
 import Todo_List from "../challanges/medium/Todo_List";
 import StopWatch from "../challanges/medium/StopWatch";
 import Quiz_App from "../challanges/medium/Quiz_App";
+import Chess_Board from "../challanges/medium/Chess_Board";
+import Transfer_List from "../challanges/medium/Transfer_List";
+import Infinite_Scroll from "../challanges/medium/Infinite_Scroll";
+import Chips_Input from "../challanges/medium/Chips_Input";
+
 
 // hard
+import Otp_validate from "../challanges/hard/Otp_validate";
 
 const HomePage = () => {
   return (
@@ -48,9 +54,22 @@ const HomePage = () => {
       {/* <Grid_lights /> */}
       {/* <Column_Table /> */}
       {/* <Todo_List /> */}
-      <StopWatch />
-      <Quiz_App />
+      {/* <StopWatch /> */}
+      {/* <Quiz_App /> */}
+      {/* <Chess_Board />           // dekhna hai ye 3
+      <Transfer_List />
+      <Infinite_Scroll /> */}
+      {/* <Chips_Input /> */}
+
+
+
+
+
       {/* Hard */}
+      <Otp_validate />
+
+
+
 
     </div>
   );

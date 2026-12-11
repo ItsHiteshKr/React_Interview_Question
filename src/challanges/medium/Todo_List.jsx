@@ -87,9 +87,12 @@ const Todo_List = () => {
                     </button>
                 </div>
 
-                <p className="text-sm text-gray-500">
-                    Double click on todo to toggle completion status
-                </p>
+                {todos.length > 0 && (
+                    <p className="text-sm text-gray-500">
+                        Double click on todo to toggle completion status
+                    </p>
+                )
+                }
 
                 {todos.length > 0 && (
                     <ul className="flex w-full flex-col gap-2">
