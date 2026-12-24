@@ -33,6 +33,7 @@ import Otp_validate from "../challanges/hard/Otp_validate";
 const HomePage = () => {
   return (
     <div className="flex flex-col items-center justify-center mt-10 gap-7">
+
       {/* Easy */}
       {/* <Counter /> */}
       {/* <ImageGallery /> */}
@@ -45,7 +46,9 @@ const HomePage = () => {
       {/* <Steppers /> */}
       {/* <TicTac_Toe /> */}
 
+
       {/* Medium */}
+
       {/* <Calculator /> */}         {/* Abhi complete karna hai */}
       {/* <Traffic_Lights /> */}
       {/* <Toast_Popup /> */}
@@ -56,9 +59,9 @@ const HomePage = () => {
       {/* <Todo_List /> */}
       {/* <StopWatch /> */}
       {/* <Quiz_App /> */}
-      {/* <Chess_Board />           // dekhna hai ye 3
-      <Transfer_List />
-      <Infinite_Scroll /> */}
+      {/* <Chess_Board /> */}
+      {/* <Transfer_List /> */}
+      {/* <Infinite_Scroll /> */}
       {/* <Chips_Input /> */}
 
 
@@ -66,7 +69,8 @@ const HomePage = () => {
 
 
       {/* Hard */}
-      <Otp_validate />
+
+      {/* <Otp_validate /> */}
 
 
 
