@@ -25,9 +25,10 @@ import Chess_Board from "../challanges/medium/Chess_Board";
 import Transfer_List from "../challanges/medium/Transfer_List";
 import Infinite_Scroll from "../challanges/medium/Infinite_Scroll";
 import Chips_Input from "../challanges/medium/Chips_Input";
-
+import Advanced_Counter from "../challanges/medium/Advanced_Counter";
 
 // hard
+import Otp_Input from "../challanges/hard/Otp_Input";
 import Otp_validate from "../challanges/hard/Otp_validate";
 
 const HomePage = () => {
@@ -59,17 +60,17 @@ const HomePage = () => {
       {/* <Todo_List /> */}
       {/* <StopWatch /> */}
       {/* <Quiz_App /> */}
-      {/* <Chess_Board /> */}
+      <Chess_Board />
       {/* <Transfer_List /> */}
       {/* <Infinite_Scroll /> */}
       {/* <Chips_Input /> */}
-
+      {/* <Advanced_Counter /> */}
 
 
 
 
       {/* Hard */}
-
+      {/* <Otp_Input /> */}
       {/* <Otp_validate /> */}
 
 
